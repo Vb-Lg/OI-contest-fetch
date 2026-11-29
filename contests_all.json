@@ -1,38 +1,6 @@
 {
-  "generated_at": 1795872537,
+  "generated_at": 1795959713,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/10/30 16:00start",
-      "start_time": 1793343600,
-      "end_time": 1793347200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261030_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/10/30 16:00start",
-      "start_time": 1793343600,
-      "end_time": 1793347200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261030_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/10/30 18:00start",
-      "start_time": 1793350800,
-      "end_time": 1793354400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261030_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/10/30 18:00start",
-      "start_time": 1793350800,
-      "end_time": 1793354400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261030_2"
-    },
     {
       "platform": "AtCoder",
       "title": "HACK TO THE FUTURE 2027 （AtCoder Heuristic Contest 074）",
@@ -40,22 +8,6 @@
       "end_time": 1794218400,
       "status": "finished",
       "url": "https://atcoder.jp/contests/ahc074"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0190 Beta",
-      "start_time": 1793358000,
-      "end_time": 1793361600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0190"
-    },
-    {
-      "platform": "Nowcoder",
-      "title": "牛客小白月赛139",
-      "start_time": 1793358000,
-      "end_time": 1793365200,
-      "status": "finished",
-      "url": "https://ac.nowcoder.com/acm/contest/141882"
     },
     {
       "platform": "AtCoder",
@@ -72,14 +24,6 @@
       "end_time": 1793465400,
       "status": "finished",
       "url": "https://codeforces.com/contests/2278"
-    },
-    {
-      "platform": "Nowcoder",
-      "title": "牛客周赛 Round 168",
-      "start_time": 1793530800,
-      "end_time": 1793538000,
-      "status": "finished",
-      "url": "https://ac.nowcoder.com/acm/contest/142559"
     },
     {
       "platform": "AtCoder",
@@ -1098,27 +1042,27 @@
       "url": "https://codeforces.com/contests/2292"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Beginner Contest 486",
+      "start_time": 1795867200,
+      "end_time": 1795873200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/abc486"
+    },
+    {
       "platform": "Nowcoder",
       "title": "2026年CCPC新疆维吾尔自治区大学生程序设计竞赛",
       "start_time": 1795924800,
       "end_time": 1795942800,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://ac.nowcoder.com/acm/contest/142934"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Heuristic Contest 075",
-      "start_time": 1795946400,
-      "end_time": 1795960800,
-      "status": "upcoming",
-      "url": "https://atcoder.jp/contests/ahc075"
     },
     {
       "platform": "Nowcoder",
       "title": "牛客周赛 Round 172",
       "start_time": 1795950000,
       "end_time": 1795957200,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://ac.nowcoder.com/acm/contest/144191"
     },
     {
