@@ -1,5 +1,5 @@
 {
-  "generated_at": 1795959713,
+  "generated_at": 1796054433,
   "contests": [
     {
       "platform": "AtCoder",
@@ -8,14 +8,6 @@
       "end_time": 1794218400,
       "status": "finished",
       "url": "https://atcoder.jp/contests/ahc074"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Beginner Contest 482",
-      "start_time": 1793448000,
-      "end_time": 1793454000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/abc482"
     },
     {
       "platform": "Codeforces",
@@ -1050,6 +1042,14 @@
       "url": "https://atcoder.jp/contests/abc486"
     },
     {
+      "platform": "AtCoder",
+      "title": "JOI 2026/2027 二次予選  過去問",
+      "start_time": 1795924800,
+      "end_time": 1795935600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/joi2027yo2"
+    },
+    {
       "platform": "Nowcoder",
       "title": "2026年CCPC新疆维吾尔自治区大学生程序设计竞赛",
       "start_time": 1795924800,
@@ -1058,12 +1058,60 @@
       "url": "https://ac.nowcoder.com/acm/contest/142934"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Heuristic Contest 075",
+      "start_time": 1795946400,
+      "end_time": 1795960800,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/ahc075"
+    },
+    {
       "platform": "Nowcoder",
       "title": "牛客周赛 Round 172",
       "start_time": 1795950000,
       "end_time": 1795957200,
       "status": "finished",
       "url": "https://ac.nowcoder.com/acm/contest/144191"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/11/30 16:00start",
+      "start_time": 1796022000,
+      "end_time": 1796025600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261130_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/11/30 16:00start",
+      "start_time": 1796022000,
+      "end_time": 1796025600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261130_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/11/30 18:00start",
+      "start_time": 1796029200,
+      "end_time": 1796032800,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261130_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/11/30 18:00start",
+      "start_time": 1796029200,
+      "end_time": 1796032800,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261130_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0211 Beta",
+      "start_time": 1796036400,
+      "end_time": 1796040000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0211"
     },
     {
       "platform": "Codeforces",
@@ -1082,12 +1130,28 @@
       "url": "https://ac.nowcoder.com/acm/contest/144700"
     },
     {
+      "platform": "UOJ",
+      "title": "UOJ CTT Round 2026 (UOJ Test Round #4)",
+      "start_time": 1796446800,
+      "end_time": 1796464800,
+      "status": "upcoming",
+      "url": "https://uoj.ac/contest/117"
+    },
+    {
       "platform": "AtCoder",
       "title": "AtCoder Beginner Contest 487",
       "start_time": 1796472000,
       "end_time": 1796478000,
       "status": "upcoming",
       "url": "https://atcoder.jp/contests/abc487"
+    },
+    {
+      "platform": "Nowcoder",
+      "title": "牛客周赛 Round 173",
+      "start_time": 1796554800,
+      "end_time": 1796562000,
+      "status": "upcoming",
+      "url": "https://ac.nowcoder.com/acm/contest/145137"
     },
     {
       "platform": "Codeforces",
@@ -1104,6 +1168,14 @@
       "end_time": 1796749500,
       "status": "upcoming",
       "url": "https://codeforces.com/contests/2282"
+    },
+    {
+      "platform": "Nowcoder",
+      "title": "牛客练习赛161",
+      "start_time": 1796986800,
+      "end_time": 1796995800,
+      "status": "upcoming",
+      "url": "https://ac.nowcoder.com/acm/contest/145169"
     },
     {
       "platform": "AtCoder",
@@ -1128,6 +1200,14 @@
       "end_time": 1797266100,
       "status": "upcoming",
       "url": "https://codeforces.com/contests/2293"
+    },
+    {
+      "platform": "Nowcoder",
+      "title": "牛客小白月赛142",
+      "start_time": 1797591600,
+      "end_time": 1797598800,
+      "status": "upcoming",
+      "url": "https://ac.nowcoder.com/acm/contest/145170"
     },
     {
       "platform": "AtCoder",
