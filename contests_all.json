@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796054433,
+  "generated_at": 1796166013,
   "contests": [
     {
       "platform": "AtCoder",
@@ -8,14 +8,6 @@
       "end_time": 1794218400,
       "status": "finished",
       "url": "https://atcoder.jp/contests/ahc074"
-    },
-    {
-      "platform": "Codeforces",
-      "title": "Codeforces Round 1131 (Div. 3)",
-      "start_time": 1793457300,
-      "end_time": 1793465400,
-      "status": "finished",
-      "url": "https://codeforces.com/contests/2278"
     },
     {
       "platform": "AtCoder",
@@ -1114,11 +1106,51 @@
       "url": "https://atcoder.jp/contests/awc0211"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/01 16:00start",
+      "start_time": 1796108400,
+      "end_time": 1796112000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261201_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/01 16:00start",
+      "start_time": 1796108400,
+      "end_time": 1796112000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261201_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/01 18:00start",
+      "start_time": 1796115600,
+      "end_time": 1796119200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261201_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/01 18:00start",
+      "start_time": 1796115600,
+      "end_time": 1796119200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261201_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0212 Beta",
+      "start_time": 1796122800,
+      "end_time": 1796126400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0212"
+    },
+    {
       "platform": "Codeforces",
       "title": "Kotlin Heroes: Practice 15",
       "start_time": 1796135400,
       "end_time": 1796740200,
-      "status": "upcoming",
+      "status": "running",
       "url": "https://codeforces.com/contests/2286"
     },
     {
@@ -1131,7 +1163,7 @@
     },
     {
       "platform": "UOJ",
-      "title": "UOJ CTT Round 2026 (UOJ Test Round #4)",
+      "title": "UOJ Test Round #4",
       "start_time": 1796446800,
       "end_time": 1796464800,
       "status": "upcoming",
@@ -1144,6 +1176,14 @@
       "end_time": 1796478000,
       "status": "upcoming",
       "url": "https://atcoder.jp/contests/abc487"
+    },
+    {
+      "platform": "Codeforces",
+      "title": "Codeforces Round 1139 (Div. 2)",
+      "start_time": 1796481300,
+      "end_time": 1796488500,
+      "status": "upcoming",
+      "url": "https://codeforces.com/contests/2294"
     },
     {
       "platform": "Nowcoder",
