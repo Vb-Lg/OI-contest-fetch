@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796166013,
+  "generated_at": 1796271033,
   "contests": [
     {
       "platform": "AtCoder",
@@ -8,46 +8,6 @@
       "end_time": 1794218400,
       "status": "finished",
       "url": "https://atcoder.jp/contests/ahc074"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/02 16:00start",
-      "start_time": 1793602800,
-      "end_time": 1793606400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261102_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/02 16:00start",
-      "start_time": 1793602800,
-      "end_time": 1793606400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261102_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/02 18:00start",
-      "start_time": 1793610000,
-      "end_time": 1793613600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261102_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/02 18:00start",
-      "start_time": 1793610000,
-      "end_time": 1793613600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261102_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0191 Beta",
-      "start_time": 1793617200,
-      "end_time": 1793620800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0191"
     },
     {
       "platform": "AtCoder",
@@ -1154,6 +1114,46 @@
       "url": "https://codeforces.com/contests/2286"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/02 16:00start",
+      "start_time": 1796194800,
+      "end_time": 1796198400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261202_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/02 16:00start",
+      "start_time": 1796194800,
+      "end_time": 1796198400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261202_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/02 18:00start",
+      "start_time": 1796202000,
+      "end_time": 1796205600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261202_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/02 18:00start",
+      "start_time": 1796202000,
+      "end_time": 1796205600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261202_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0213 Beta",
+      "start_time": 1796209200,
+      "end_time": 1796212800,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0213"
+    },
+    {
       "platform": "Nowcoder",
       "title": "牛客小白月赛141",
       "start_time": 1796382000,
@@ -1226,6 +1226,14 @@
       "url": "https://atcoder.jp/contests/abc488"
     },
     {
+      "platform": "Nowcoder",
+      "title": "牛客周赛 Round 174",
+      "start_time": 1797159600,
+      "end_time": 1797166800,
+      "status": "upcoming",
+      "url": "https://ac.nowcoder.com/acm/contest/145255"
+    },
+    {
       "platform": "AtCoder",
       "title": "AtCoder Grand Contest 080",
       "start_time": 1797163200,
@@ -1259,11 +1267,27 @@
     },
     {
       "platform": "AtCoder",
+      "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+      "start_time": 1798286400,
+      "end_time": 1798292400,
+      "status": "upcoming",
+      "url": "https://atcoder.jp/contests/abc490"
+    },
+    {
+      "platform": "AtCoder",
       "title": "AtCoder Grand Contest 081",
       "start_time": 1798372800,
       "end_time": 1798383600,
       "status": "upcoming",
       "url": "https://atcoder.jp/contests/agc081"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Beginner Contest 491",
+      "start_time": 1798891200,
+      "end_time": 1798897200,
+      "status": "upcoming",
+      "url": "https://atcoder.jp/contests/abc491"
     },
     {
       "platform": "AtCoder",
