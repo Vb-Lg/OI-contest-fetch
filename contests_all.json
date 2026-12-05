@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796362210,
+  "generated_at": 1796477955,
   "contests": [
     {
       "platform": "AtCoder",
@@ -8,94 +8,6 @@
       "end_time": 1794218400,
       "status": "finished",
       "url": "https://atcoder.jp/contests/ahc074"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/04 16:00start",
-      "start_time": 1793775600,
-      "end_time": 1793779200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261104_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/04 16:00start",
-      "start_time": 1793775600,
-      "end_time": 1793779200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261104_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/04 18:00start",
-      "start_time": 1793782800,
-      "end_time": 1793786400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261104_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/04 18:00start",
-      "start_time": 1793782800,
-      "end_time": 1793786400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261104_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0193 Beta",
-      "start_time": 1793790000,
-      "end_time": 1793793600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0193"
-    },
-    {
-      "platform": "Codeforces",
-      "title": "Educational Codeforces Round 196 (Rated for Div. 2)",
-      "start_time": 1793803500,
-      "end_time": 1793810700,
-      "status": "finished",
-      "url": "https://codeforces.com/contests/2283"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/05 16:00start",
-      "start_time": 1793862000,
-      "end_time": 1793865600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261105_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/05 16:00start",
-      "start_time": 1793862000,
-      "end_time": 1793865600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261105_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/05 18:00start",
-      "start_time": 1793869200,
-      "end_time": 1793872800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261105_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/05 18:00start",
-      "start_time": 1793869200,
-      "end_time": 1793872800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261105_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0194 Beta",
-      "start_time": 1793876400,
-      "end_time": 1793880000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0194"
     },
     {
       "platform": "AtCoder",
@@ -136,14 +48,6 @@
       "end_time": 1793966400,
       "status": "finished",
       "url": "https://atcoder.jp/contests/awc0195"
-    },
-    {
-      "platform": "Nowcoder",
-      "title": "牛客练习赛159",
-      "start_time": 1793962800,
-      "end_time": 1793971800,
-      "status": "finished",
-      "url": "https://ac.nowcoder.com/acm/contest/142560"
     },
     {
       "platform": "Codeforces",
@@ -1154,11 +1058,51 @@
       "url": "https://atcoder.jp/contests/awc0214"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/04 16:00start",
+      "start_time": 1796367600,
+      "end_time": 1796371200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261204_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/04 16:00start",
+      "start_time": 1796367600,
+      "end_time": 1796371200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261204_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/04 18:00start",
+      "start_time": 1796374800,
+      "end_time": 1796378400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261204_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/04 18:00start",
+      "start_time": 1796374800,
+      "end_time": 1796378400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261204_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0215 Beta",
+      "start_time": 1796382000,
+      "end_time": 1796385600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0215"
+    },
+    {
       "platform": "Nowcoder",
       "title": "牛客小白月赛141",
       "start_time": 1796382000,
       "end_time": 1796389200,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://ac.nowcoder.com/acm/contest/144700"
     },
     {
@@ -1166,16 +1110,8 @@
       "title": "UOJ Test Round #4",
       "start_time": 1796446800,
       "end_time": 1796464800,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://uoj.ac/contest/117"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Beginner Contest 487",
-      "start_time": 1796472000,
-      "end_time": 1796478000,
-      "status": "upcoming",
-      "url": "https://atcoder.jp/contests/abc487"
     },
     {
       "platform": "Codeforces",
