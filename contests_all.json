@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796565088,
+  "generated_at": 1796659321,
   "contests": [
     {
       "platform": "AtCoder",
@@ -8,22 +8,6 @@
       "end_time": 1794218400,
       "status": "finished",
       "url": "https://atcoder.jp/contests/ahc074"
-    },
-    {
-      "platform": "Codeforces",
-      "title": "Codeforces Round 1132 (Div. 2)",
-      "start_time": 1793975700,
-      "end_time": 1793983800,
-      "status": "finished",
-      "url": "https://codeforces.com/contests/2284"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Beginner Contest 483",
-      "start_time": 1794052800,
-      "end_time": 1794058800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/abc483"
     },
     {
       "platform": "Codeforces",
@@ -1090,6 +1074,46 @@
       "url": "https://ac.nowcoder.com/acm/contest/145137"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/07 16:00start",
+      "start_time": 1796626800,
+      "end_time": 1796630400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261207_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/07 16:00start",
+      "start_time": 1796626800,
+      "end_time": 1796630400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261207_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/07 18:00start",
+      "start_time": 1796634000,
+      "end_time": 1796637600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261207_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/07 18:00start",
+      "start_time": 1796634000,
+      "end_time": 1796637600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261207_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0216 Beta",
+      "start_time": 1796641200,
+      "end_time": 1796644800,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0216"
+    },
+    {
       "platform": "Codeforces",
       "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "start_time": 1796727600,
@@ -1115,7 +1139,7 @@
     },
     {
       "platform": "Codeforces",
-      "title": "Codeforces Round (Div. 3)",
+      "title": "Codeforces Round 1140 (Div. 3)",
       "start_time": 1796999700,
       "end_time": 1797007800,
       "status": "upcoming",
