@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796659321,
+  "generated_at": 1796744967,
   "contests": [
     {
       "platform": "AtCoder",
@@ -8,30 +8,6 @@
       "end_time": 1794218400,
       "status": "finished",
       "url": "https://atcoder.jp/contests/ahc074"
-    },
-    {
-      "platform": "Codeforces",
-      "title": "Codeforces Round 1133 (Div. 1)",
-      "start_time": 1794062100,
-      "end_time": 1794071100,
-      "status": "finished",
-      "url": "https://codeforces.com/contests/2279"
-    },
-    {
-      "platform": "Codeforces",
-      "title": "Codeforces Round 1133 (Div. 2)",
-      "start_time": 1794062100,
-      "end_time": 1794071100,
-      "status": "finished",
-      "url": "https://codeforces.com/contests/2280"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Grand Contest 079",
-      "start_time": 1794139200,
-      "end_time": 1794151800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/agc079"
     },
     {
       "platform": "AtCoder",
@@ -910,7 +886,7 @@
       "title": "Kotlin Heroes: Practice 15",
       "start_time": 1796135400,
       "end_time": 1796740200,
-      "status": "running",
+      "status": "finished",
       "url": "https://codeforces.com/contests/2286"
     },
     {
@@ -1114,11 +1090,51 @@
       "url": "https://atcoder.jp/contests/awc0216"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/08 16:00start",
+      "start_time": 1796713200,
+      "end_time": 1796716800,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261208_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/08 16:00start",
+      "start_time": 1796713200,
+      "end_time": 1796716800,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261208_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/08 18:00start",
+      "start_time": 1796720400,
+      "end_time": 1796724000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261208_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/08 18:00start",
+      "start_time": 1796720400,
+      "end_time": 1796724000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261208_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0217 Beta",
+      "start_time": 1796727600,
+      "end_time": 1796731200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0217"
+    },
+    {
       "platform": "Codeforces",
       "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "start_time": 1796727600,
       "end_time": 1797937200,
-      "status": "upcoming",
+      "status": "running",
       "url": "https://codeforces.com/contests/2291"
     },
     {
@@ -1126,7 +1142,7 @@
       "title": "Kotlin Heroes: Episode 15",
       "start_time": 1796740500,
       "end_time": 1796749500,
-      "status": "upcoming",
+      "status": "running",
       "url": "https://codeforces.com/contests/2282"
     },
     {
@@ -1186,12 +1202,28 @@
       "url": "https://codeforces.com/contests/2293"
     },
     {
+      "platform": "Codeforces",
+      "title": "Codeforces Round (Div. 2)",
+      "start_time": 1797345300,
+      "end_time": 1797352500,
+      "status": "upcoming",
+      "url": "https://codeforces.com/contests/2297"
+    },
+    {
       "platform": "Nowcoder",
       "title": "牛客小白月赛142",
       "start_time": 1797591600,
       "end_time": 1797598800,
       "status": "upcoming",
       "url": "https://ac.nowcoder.com/acm/contest/145170"
+    },
+    {
+      "platform": "Nowcoder",
+      "title": "牛客周赛 Round 175",
+      "start_time": 1797764400,
+      "end_time": 1797771600,
+      "status": "upcoming",
+      "url": "https://ac.nowcoder.com/acm/contest/145627"
     },
     {
       "platform": "AtCoder",
