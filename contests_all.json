@@ -1,54 +1,6 @@
 {
-  "generated_at": 1796744967,
+  "generated_at": 1796840297,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "HACK TO THE FUTURE 2027 （AtCoder Heuristic Contest 074）",
-      "start_time": 1793354400,
-      "end_time": 1794218400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/ahc074"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/09 16:00start",
-      "start_time": 1794207600,
-      "end_time": 1794211200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261109_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/09 16:00start",
-      "start_time": 1794207600,
-      "end_time": 1794211200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261109_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/09 18:00start",
-      "start_time": 1794214800,
-      "end_time": 1794218400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261109_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/09 18:00start",
-      "start_time": 1794214800,
-      "end_time": 1794218400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261109_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0196 Beta",
-      "start_time": 1794222000,
-      "end_time": 1794225600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0196"
-    },
     {
       "platform": "AtCoder",
       "title": "AtCoder Daily Training ALL 2026/11/10 16:00start",
@@ -1142,8 +1094,48 @@
       "title": "Kotlin Heroes: Episode 15",
       "start_time": 1796740500,
       "end_time": 1796749500,
-      "status": "running",
+      "status": "finished",
       "url": "https://codeforces.com/contests/2282"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/09 16:00start",
+      "start_time": 1796799600,
+      "end_time": 1796803200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261209_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/09 16:00start",
+      "start_time": 1796799600,
+      "end_time": 1796803200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261209_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/09 18:00start",
+      "start_time": 1796806800,
+      "end_time": 1796810400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261209_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/09 18:00start",
+      "start_time": 1796806800,
+      "end_time": 1796810400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261209_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0218 Beta",
+      "start_time": 1796814000,
+      "end_time": 1796817600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0218"
     },
     {
       "platform": "Nowcoder",
@@ -1232,6 +1224,14 @@
       "end_time": 1797774000,
       "status": "upcoming",
       "url": "https://atcoder.jp/contests/abc489"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Heuristic Contest 076",
+      "start_time": 1798264800,
+      "end_time": 1798279200,
+      "status": "upcoming",
+      "url": "https://atcoder.jp/contests/ahc076"
     },
     {
       "platform": "AtCoder",
