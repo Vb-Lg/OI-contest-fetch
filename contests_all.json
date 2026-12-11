@@ -1,46 +1,6 @@
 {
-  "generated_at": 1796932952,
+  "generated_at": 1797023828,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/11 16:00start",
-      "start_time": 1794380400,
-      "end_time": 1794384000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261111_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/11 16:00start",
-      "start_time": 1794380400,
-      "end_time": 1794384000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261111_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/11 18:00start",
-      "start_time": 1794387600,
-      "end_time": 1794391200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261111_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/11 18:00start",
-      "start_time": 1794387600,
-      "end_time": 1794391200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261111_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0198 Beta",
-      "start_time": 1794394800,
-      "end_time": 1794398400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0198"
-    },
     {
       "platform": "AtCoder",
       "title": "AtCoder Daily Training ALL 2026/11/12 16:00start",
@@ -1130,20 +1090,68 @@
       "url": "https://atcoder.jp/contests/awc0219"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/11 16:00start",
+      "start_time": 1796972400,
+      "end_time": 1796976000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261211_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/11 16:00start",
+      "start_time": 1796972400,
+      "end_time": 1796976000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261211_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/11 18:00start",
+      "start_time": 1796979600,
+      "end_time": 1796983200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261211_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/11 18:00start",
+      "start_time": 1796979600,
+      "end_time": 1796983200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261211_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0220 Beta",
+      "start_time": 1796986800,
+      "end_time": 1796990400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0220"
+    },
+    {
       "platform": "Nowcoder",
       "title": "牛客练习赛161",
       "start_time": 1796986800,
       "end_time": 1796995800,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://ac.nowcoder.com/acm/contest/145169"
     },
     {
       "platform": "Codeforces",
       "title": "Codeforces Round 1140 (Div. 3)",
-      "start_time": 1796999700,
-      "end_time": 1797007800,
-      "status": "upcoming",
+      "start_time": 1797000300,
+      "end_time": 1797008400,
+      "status": "finished",
       "url": "https://codeforces.com/contests/2295"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
+      "start_time": 1797039000,
+      "end_time": 1797060600,
+      "status": "upcoming",
+      "url": "https://atcoder.jp/contests/future-contest-2027-final-open"
     },
     {
       "platform": "AtCoder",
@@ -1248,6 +1256,14 @@
       "end_time": 1798897200,
       "status": "upcoming",
       "url": "https://atcoder.jp/contests/abc491"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）",
+      "start_time": 1799582400,
+      "end_time": 1799589600,
+      "status": "upcoming",
+      "url": "https://atcoder.jp/contests/arc235"
     },
     {
       "platform": "AtCoder",
