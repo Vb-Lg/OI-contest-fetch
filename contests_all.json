@@ -1,54 +1,6 @@
 {
-  "generated_at": 1797023828,
+  "generated_at": 1797105550,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/12 16:00start",
-      "start_time": 1794466800,
-      "end_time": 1794470400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261112_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/12 16:00start",
-      "start_time": 1794466800,
-      "end_time": 1794470400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261112_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/12 18:00start",
-      "start_time": 1794474000,
-      "end_time": 1794477600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261112_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/12 18:00start",
-      "start_time": 1794474000,
-      "end_time": 1794477600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261112_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0199 Beta",
-      "start_time": 1794481200,
-      "end_time": 1794484800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0199"
-    },
-    {
-      "platform": "Codeforces",
-      "title": "Codeforces Round 1134 (Div. 4)",
-      "start_time": 1794494100,
-      "end_time": 1794502200,
-      "status": "finished",
-      "url": "https://codeforces.com/contests/2290"
-    },
     {
       "platform": "AtCoder",
       "title": "AtCoder Daily Training ALL 2026/11/13 16:00start",
@@ -1147,10 +1099,18 @@
     },
     {
       "platform": "AtCoder",
+      "title": "HACK TO THE FUTURE 2027 10回目記念特別本選",
+      "start_time": 1797039000,
+      "end_time": 1797060600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/future-contest-2027-final"
+    },
+    {
+      "platform": "AtCoder",
       "title": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
       "start_time": 1797039000,
       "end_time": 1797060600,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://atcoder.jp/contests/future-contest-2027-final-open"
     },
     {
@@ -1158,7 +1118,7 @@
       "title": "AtCoder Beginner Contest 488",
       "start_time": 1797076800,
       "end_time": 1797082800,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://atcoder.jp/contests/abc488"
     },
     {
