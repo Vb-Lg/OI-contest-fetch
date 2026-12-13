@@ -1,54 +1,6 @@
 {
-  "generated_at": 1797105550,
+  "generated_at": 1797189937,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/13 16:00start",
-      "start_time": 1794553200,
-      "end_time": 1794556800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261113_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/13 16:00start",
-      "start_time": 1794553200,
-      "end_time": 1794556800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261113_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/13 18:00start",
-      "start_time": 1794560400,
-      "end_time": 1794564000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261113_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/13 18:00start",
-      "start_time": 1794560400,
-      "end_time": 1794564000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261113_2"
-    },
-    {
-      "platform": "Nowcoder",
-      "title": "牛客小白月赛140",
-      "start_time": 1794567600,
-      "end_time": 1794574800,
-      "status": "finished",
-      "url": "https://ac.nowcoder.com/acm/contest/143195"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0200 Beta",
-      "start_time": 1794567600,
-      "end_time": 1794576600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0200"
-    },
     {
       "platform": "AtCoder",
       "title": "AtCoder Beginner Contest 484",
@@ -1126,7 +1078,7 @@
       "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "start_time": 1797149100,
       "end_time": 1797167100,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://codeforces.com/contests/2296"
     },
     {
@@ -1134,7 +1086,7 @@
       "title": "牛客周赛 Round 174",
       "start_time": 1797159600,
       "end_time": 1797166800,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://ac.nowcoder.com/acm/contest/145255"
     },
     {
@@ -1142,7 +1094,7 @@
       "title": "AtCoder Grand Contest 080",
       "start_time": 1797163200,
       "end_time": 1797174000,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://atcoder.jp/contests/agc080"
     },
     {
@@ -1155,7 +1107,7 @@
     },
     {
       "platform": "Codeforces",
-      "title": "Codeforces Round (Div. 2)",
+      "title": "Codeforces Round 1141 (Div. 2)",
       "start_time": 1797345300,
       "end_time": 1797352500,
       "status": "upcoming",
@@ -1184,6 +1136,14 @@
       "end_time": 1797774000,
       "status": "upcoming",
       "url": "https://atcoder.jp/contests/abc489"
+    },
+    {
+      "platform": "Codeforces",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "start_time": 1797950100,
+      "end_time": 1797958200,
+      "status": "upcoming",
+      "url": "https://codeforces.com/contests/2298"
     },
     {
       "platform": "AtCoder",
