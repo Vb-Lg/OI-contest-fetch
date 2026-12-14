@@ -1,14 +1,6 @@
 {
-  "generated_at": 1797189937,
+  "generated_at": 1797283639,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Beginner Contest 484",
-      "start_time": 1794657600,
-      "end_time": 1794663600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/abc484"
-    },
     {
       "platform": "Nowcoder",
       "title": "牛客周赛 Round 170",
@@ -1098,11 +1090,51 @@
       "url": "https://atcoder.jp/contests/agc080"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/14 16:00start",
+      "start_time": 1797231600,
+      "end_time": 1797235200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261214_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/14 16:00start",
+      "start_time": 1797231600,
+      "end_time": 1797235200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261214_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/14 18:00start",
+      "start_time": 1797238800,
+      "end_time": 1797242400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261214_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/14 18:00start",
+      "start_time": 1797238800,
+      "end_time": 1797242400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261214_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0221 Beta",
+      "start_time": 1797246000,
+      "end_time": 1797249600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0221"
+    },
+    {
       "platform": "Codeforces",
       "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "start_time": 1797258900,
       "end_time": 1797266100,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://codeforces.com/contests/2293"
     },
     {
@@ -1120,6 +1152,14 @@
       "end_time": 1797598800,
       "status": "upcoming",
       "url": "https://ac.nowcoder.com/acm/contest/145170"
+    },
+    {
+      "platform": "Codeforces",
+      "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "start_time": 1797757500,
+      "end_time": 1797775500,
+      "status": "upcoming",
+      "url": "https://codeforces.com/contests/2299"
     },
     {
       "platform": "Nowcoder",
@@ -1208,6 +1248,14 @@
       "end_time": 1801044000,
       "status": "upcoming",
       "url": "https://ac.nowcoder.com/acm/contest/143814"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "The 4th Masters Championship-qual-",
+      "start_time": 1803787200,
+      "end_time": 1803808800,
+      "status": "upcoming",
+      "url": "https://atcoder.jp/contests/masters2027-qual"
     }
   ]
 }
