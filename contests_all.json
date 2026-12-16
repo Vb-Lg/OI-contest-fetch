@@ -1,46 +1,6 @@
 {
-  "generated_at": 1797381568,
+  "generated_at": 1797435286,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/16 16:00start",
-      "start_time": 1794812400,
-      "end_time": 1794816000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261116_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/16 16:00start",
-      "start_time": 1794812400,
-      "end_time": 1794816000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261116_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/16 18:00start",
-      "start_time": 1794819600,
-      "end_time": 1794823200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261116_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/16 18:00start",
-      "start_time": 1794819600,
-      "end_time": 1794823200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261116_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0201 Beta",
-      "start_time": 1794826800,
-      "end_time": 1794830400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0201"
-    },
     {
       "platform": "AtCoder",
       "title": "AtCoder Daily Training ALL 2026/11/17 16:00start",
@@ -1170,6 +1130,46 @@
       "url": "https://codeforces.com/contests/2297"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/16 16:00start",
+      "start_time": 1797404400,
+      "end_time": 1797408000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261216_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/16 16:00start",
+      "start_time": 1797404400,
+      "end_time": 1797408000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261216_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/16 18:00start",
+      "start_time": 1797411600,
+      "end_time": 1797415200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261216_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/16 18:00start",
+      "start_time": 1797411600,
+      "end_time": 1797415200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261216_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0223 Beta",
+      "start_time": 1797418800,
+      "end_time": 1797422400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0223"
+    },
+    {
       "platform": "Nowcoder",
       "title": "牛客小白月赛142",
       "start_time": 1797591600,
@@ -1203,7 +1203,7 @@
     },
     {
       "platform": "Codeforces",
-      "title": "Codeforces Round (Div. 1)",
+      "title": "Codeforces Round 1142 (Div. 1)",
       "start_time": 1797950100,
       "end_time": 1797960900,
       "status": "upcoming",
@@ -1211,7 +1211,7 @@
     },
     {
       "platform": "Codeforces",
-      "title": "Codeforces Round (Div. 2)",
+      "title": "Codeforces Round 1142 (Div. 2)",
       "start_time": 1797950100,
       "end_time": 1797960900,
       "status": "upcoming",
@@ -1219,7 +1219,7 @@
     },
     {
       "platform": "Codeforces",
-      "title": "Codeforces Round (Div. 3)",
+      "title": "Codeforces Round 1142 (Div. 3)",
       "start_time": 1797950100,
       "end_time": 1797960900,
       "status": "upcoming",
@@ -1227,7 +1227,7 @@
     },
     {
       "platform": "Codeforces",
-      "title": "Codeforces Round (Div. 3)",
+      "title": "Codeforces Round 1143 (Div. 3)",
       "start_time": 1798122900,
       "end_time": 1798131900,
       "status": "upcoming",
@@ -1251,7 +1251,7 @@
     },
     {
       "platform": "Codeforces",
-      "title": "Codeforces Round (Div. 2)",
+      "title": "Codeforces Round 1144 (Div. 2)",
       "start_time": 1798295700,
       "end_time": 1798302900,
       "status": "upcoming",
