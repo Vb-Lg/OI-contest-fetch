@@ -1,38 +1,6 @@
 {
-  "generated_at": 1797435286,
+  "generated_at": 1797505920,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/17 16:00start",
-      "start_time": 1794898800,
-      "end_time": 1794902400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261117_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/17 16:00start",
-      "start_time": 1794898800,
-      "end_time": 1794902400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261117_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/17 18:00start",
-      "start_time": 1794906000,
-      "end_time": 1794909600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261117_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/17 18:00start",
-      "start_time": 1794906000,
-      "end_time": 1794909600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261117_2"
-    },
     {
       "platform": "AtCoder",
       "title": "AtCoder Weekday Contest 0202 Beta",
@@ -1168,6 +1136,38 @@
       "end_time": 1797422400,
       "status": "finished",
       "url": "https://atcoder.jp/contests/awc0223"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/17 16:00start",
+      "start_time": 1797490800,
+      "end_time": 1797494400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261217_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/17 16:00start",
+      "start_time": 1797490800,
+      "end_time": 1797494400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261217_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/17 18:00start",
+      "start_time": 1797498000,
+      "end_time": 1797501600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261217_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/17 18:00start",
+      "start_time": 1797498000,
+      "end_time": 1797501600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261217_2"
     },
     {
       "platform": "Nowcoder",
