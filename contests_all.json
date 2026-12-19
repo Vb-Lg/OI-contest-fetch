@@ -1,46 +1,6 @@
 {
-  "generated_at": 1797590713,
+  "generated_at": 1797675319,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0203 Beta",
-      "start_time": 1794999600,
-      "end_time": 1795003200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0203"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/19 16:00start",
-      "start_time": 1795071600,
-      "end_time": 1795075200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261119_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/19 16:00start",
-      "start_time": 1795071600,
-      "end_time": 1795075200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261119_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/19 18:00start",
-      "start_time": 1795078800,
-      "end_time": 1795082400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261119_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/19 18:00start",
-      "start_time": 1795078800,
-      "end_time": 1795082400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261119_2"
-    },
     {
       "platform": "AtCoder",
       "title": "AtCoder Weekday Contest 0204 Beta",
@@ -1170,12 +1130,44 @@
       "url": "https://atcoder.jp/contests/adt_easy_20261218_2"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0225 Beta",
+      "start_time": 1797591600,
+      "end_time": 1797595200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0225"
+    },
+    {
       "platform": "Nowcoder",
       "title": "牛客小白月赛142",
       "start_time": 1797591600,
       "end_time": 1797598800,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://ac.nowcoder.com/acm/contest/145170"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "第三回 AtCoder Japan Open Algorithm -決勝-",
+      "start_time": 1797640200,
+      "end_time": 1797654600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/ajo2026algo-final"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "第三回 AtCoder Japan Open Algorithm -決勝-（オープンコンテスト）",
+      "start_time": 1797640200,
+      "end_time": 1797654600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/ajo2026algo-final-open"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "第三回 AtCoder Japan Open Heuristic -決勝-",
+      "start_time": 1797640200,
+      "end_time": 1797665400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/ajo2026heuristic-final"
     },
     {
       "platform": "Codeforces",
