@@ -1,46 +1,6 @@
 {
-  "generated_at": 1797675319,
+  "generated_at": 1797762088,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0204 Beta",
-      "start_time": 1795086000,
-      "end_time": 1795089600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0204"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/20 16:00start",
-      "start_time": 1795158000,
-      "end_time": 1795161600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261120_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/20 16:00start",
-      "start_time": 1795158000,
-      "end_time": 1795161600,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261120_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/20 18:00start",
-      "start_time": 1795165200,
-      "end_time": 1795168800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261120_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/20 18:00start",
-      "start_time": 1795165200,
-      "end_time": 1795168800,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261120_2"
-    },
     {
       "platform": "AtCoder",
       "title": "AtCoder Weekday Contest 0205 Beta",
@@ -1174,7 +1134,7 @@
       "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "start_time": 1797757500,
       "end_time": 1797775500,
-      "status": "upcoming",
+      "status": "running",
       "url": "https://codeforces.com/contests/2299"
     },
     {
