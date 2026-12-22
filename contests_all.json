@@ -1,38 +1,6 @@
 {
-  "generated_at": 1797855240,
+  "generated_at": 1797940747,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Beginner Contest 485",
-      "start_time": 1795262400,
-      "end_time": 1795268400,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/abc485"
-    },
-    {
-      "platform": "Codeforces",
-      "title": "Codeforces Round 1136 (Div. 1)",
-      "start_time": 1795271700,
-      "end_time": 1795278900,
-      "status": "finished",
-      "url": "https://codeforces.com/contests/2287"
-    },
-    {
-      "platform": "Codeforces",
-      "title": "Codeforces Round 1136 (Div. 2)",
-      "start_time": 1795271700,
-      "end_time": 1795278900,
-      "status": "finished",
-      "url": "https://codeforces.com/contests/2288"
-    },
-    {
-      "platform": "Codeforces",
-      "title": "Codeforces Round 1137 (Div. 2)",
-      "start_time": 1795338300,
-      "end_time": 1795345500,
-      "status": "finished",
-      "url": "https://codeforces.com/contests/2289"
-    },
     {
       "platform": "Nowcoder",
       "title": "牛客周赛 Round 171",
@@ -646,7 +614,7 @@
       "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "start_time": 1796727600,
       "end_time": 1797937200,
-      "status": "running",
+      "status": "finished",
       "url": "https://codeforces.com/contests/2291"
     },
     {
@@ -1114,6 +1082,78 @@
       "url": "https://atcoder.jp/contests/abc489"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/21 16:00start",
+      "start_time": 1797836400,
+      "end_time": 1797840000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261221_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/21 16:00start",
+      "start_time": 1797836400,
+      "end_time": 1797840000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261221_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/21 18:00start",
+      "start_time": 1797843600,
+      "end_time": 1797847200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261221_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/21 18:00start",
+      "start_time": 1797843600,
+      "end_time": 1797847200,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261221_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0226 Beta",
+      "start_time": 1797850800,
+      "end_time": 1797854400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0226"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/22 16:00start",
+      "start_time": 1797922800,
+      "end_time": 1797926400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261222_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/22 16:00start",
+      "start_time": 1797922800,
+      "end_time": 1797926400,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261222_1"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training ALL 2026/12/22 18:00start",
+      "start_time": 1797930000,
+      "end_time": 1797933600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_all_20261222_2"
+    },
+    {
+      "platform": "AtCoder",
+      "title": "AtCoder Daily Training EASY 2026/12/22 18:00start",
+      "start_time": 1797930000,
+      "end_time": 1797933600,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/adt_easy_20261222_2"
+    },
+    {
       "platform": "Codeforces",
       "title": "Codeforces Round 1142 (Div. 1)",
       "start_time": 1797950100,
@@ -1200,6 +1240,14 @@
       "end_time": 1798565700,
       "status": "upcoming",
       "url": "https://codeforces.com/contests/2301"
+    },
+    {
+      "platform": "Nowcoder",
+      "title": "牛客2026跨年场",
+      "start_time": 1798722000,
+      "end_time": 1798733100,
+      "status": "upcoming",
+      "url": "https://ac.nowcoder.com/acm/contest/144751"
     },
     {
       "platform": "Nowcoder",
