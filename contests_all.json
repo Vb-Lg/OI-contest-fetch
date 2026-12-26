@@ -1,46 +1,6 @@
 {
-  "generated_at": 1798199067,
+  "generated_at": 1798283612,
   "contests": [
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Weekday Contest 0208 Beta",
-      "start_time": 1795604400,
-      "end_time": 1795608000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/awc0208"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/26 16:00start",
-      "start_time": 1795676400,
-      "end_time": 1795680000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261126_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/26 16:00start",
-      "start_time": 1795676400,
-      "end_time": 1795680000,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261126_1"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training ALL 2026/11/26 18:00start",
-      "start_time": 1795683600,
-      "end_time": 1795687200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_all_20261126_2"
-    },
-    {
-      "platform": "AtCoder",
-      "title": "AtCoder Daily Training EASY 2026/11/26 18:00start",
-      "start_time": 1795683600,
-      "end_time": 1795687200,
-      "status": "finished",
-      "url": "https://atcoder.jp/contests/adt_easy_20261126_2"
-    },
     {
       "platform": "AtCoder",
       "title": "AtCoder Weekday Contest 0209 Beta",
@@ -1186,11 +1146,19 @@
       "url": "https://atcoder.jp/contests/adt_easy_20261225_2"
     },
     {
+      "platform": "AtCoder",
+      "title": "AtCoder Weekday Contest 0230 Beta",
+      "start_time": 1798196400,
+      "end_time": 1798200000,
+      "status": "finished",
+      "url": "https://atcoder.jp/contests/awc0230"
+    },
+    {
       "platform": "Nowcoder",
       "title": "牛客挑战赛95",
       "start_time": 1798196400,
       "end_time": 1798207200,
-      "status": "running",
+      "status": "finished",
       "url": "https://ac.nowcoder.com/acm/contest/146161"
     },
     {
@@ -1198,7 +1166,7 @@
       "title": "AtCoder Heuristic Contest 076",
       "start_time": 1798264800,
       "end_time": 1798279200,
-      "status": "upcoming",
+      "status": "finished",
       "url": "https://atcoder.jp/contests/ahc076"
     },
     {
@@ -1304,6 +1272,14 @@
       "end_time": 1799502000,
       "status": "upcoming",
       "url": "https://atcoder.jp/contests/abc492"
+    },
+    {
+      "platform": "UOJ",
+      "title": "UOJ Round #36",
+      "start_time": 1799575200,
+      "end_time": 1799589600,
+      "status": "upcoming",
+      "url": "https://uoj.ac/contest/118"
     },
     {
       "platform": "AtCoder",
